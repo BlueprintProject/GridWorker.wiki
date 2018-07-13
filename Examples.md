@@ -156,3 +156,21 @@ func main() {
 	}
 }
 ```
+
+The output on the requester console will look something like the following
+
+```
+Queing 1024 tasks
+lctvcWHrKMmKhSWECPxQOBQhk => e1291e3f286b6e87b5835c85b1906d24f65a8806
+pokUFPdobWtZiVHMlPqpOVGQE => fc489bda16cf33af9dd1e29dda60b999dc352ebb
+sFuPMTOJtQcHmbcQCgvJhwtNn => bd2727cf9b2cbdab5bc5e22255063d1f74462080
+PLrDOWXbolXDvlHzSbXEsFBMP => 3fbc4939ea246b90cddab2fa4169a712344f03fb
+YMRdyhXpWIBghPXWzOzcMbFzG => b84976df48e98559e02d6f5cf2ce6c64174062d8
+dWZvMlTpswwCEkHkLtcTrRmOi => 700018030708aa89b438de0ef98dfbd673fd57ef
+VlOxwAAbYqxIRIpfOgFboVHGG => 202d0b6d192b69d3d7e8c14cfa498b00f1c69faa
+oOAehNklLViFFziCIGnTGMGXK => c9cc0f546cf02356808f4feb8be9893934b4a9a0
+PlLmkrRkjGEEDkxPWRmhkHqNq => ab9673cc7d2d7f78a5585469957c5e23ec1595f0
+hesPQgfaImwLONwRtEyrrSQzX => 7b0e56ab7704269f5798be6470a4b3a59627db92
+eIOvisqpPGgWZYehoeNVkMhGr => d21d9e81fbde8d72c3e13222f8bfffb1eaf0c101
+SAnCMYeJFJYTrCRnCvcfFuwZp => 2877efc83dc7ef50ddfe84d33b2a407f8a2ef181
+```
